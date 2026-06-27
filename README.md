@@ -1,28 +1,32 @@
-DNA Sequence GC Content Analyzer
+# DNA Sequence GC Content Analyzer
 
-DNA Sequence GC Content Analyzer merupakan aplikasi berbasis web yang dikembangkan menggunakan Python dan Flask untuk menganalisis data sekuens DNA dalam format FASTA maupun FASTQ. Aplikasi ini mampu menghitung komposisi nukleotida, panjang sekuens, GC Content, menampilkan statistik hasil analisis, membuat visualisasi grafik, serta mengekspor hasil analisis ke dalam format CSV.
+DNA Sequence GC Content Analyzer merupakan aplikasi berbasis web yang dikembangkan menggunakan Python dan Flask untuk menganalisis data sekuens DNA dalam format FASTA maupun FASTQ.
 
-Fitur
-Upload file DNA berformat FASTA (.fasta, .fa) dan FASTQ (.fastq, .fq)
-Validasi format file
-Parsing file FASTA dan FASTQ
-Perhitungan jumlah nukleotida A, T, G, dan C
-Perhitungan panjang setiap sekuens
-Perhitungan GC Content (%)
-Menampilkan ringkasan hasil analisis
-Menampilkan Top 3 sekuens dengan GC Content tertinggi
-Visualisasi GC Content menggunakan grafik batang
-Mengunduh hasil analisis dalam format CSV
-Antarmuka berbasis web menggunakan Flask
+Aplikasi ini mampu:
 
-Teknologi yang Digunakan
-Python
-Flask
-HTML
-CSS
-Matplotlib
+- Menghitung komposisi nukleotida (A, T, G, C)
+- Menghitung panjang sekuens
+- Menghitung GC Content (%)
+- Menampilkan ringkasan hasil analisis
+- Menampilkan Top 3 GC Content
+- Membuat visualisasi grafik
+- Mengunduh hasil analisis dalam format CSV
 
-Struktur Project
+---
+
+# Teknologi yang Digunakan
+
+- Python
+- Flask
+- HTML
+- CSS
+- Matplotlib
+
+---
+
+# Struktur Project
+
+```text
 bioseq_analyzer/
 │
 ├── app.py
@@ -54,40 +58,69 @@ bioseq_analyzer/
 ├── uploads/
 ├── outputs/
 └── rbcl_dataset.fasta
+```
 
-Cara Menjalankan Program
-Clone repository.
-git clone https://github.com/username/bioseq_analyzer.git
-Masuk ke folder project.
-cd bioseq_analyzer
-Install library yang dibutuhkan.
+---
+
+# Cara Menjalankan Program
+
+1. Clone repository
+
+```bash
+git clone https://github.com/nakhwahzulfatulwardah-tech/DNA-Sequence-GC-Analyzer.git
+```
+
+2. Masuk ke folder project
+
+```bash
+cd DNA-Sequence-GC-Analyzer
+```
+
+3. Install library
+
+```bash
 pip install -r requirements.txt
-Jalankan aplikasi.
+```
+
+4. Jalankan aplikasi
+
+```bash
 python app.py
-Buka browser dan akses alamat berikut.
+```
+
+5. Buka browser
+
+```
 http://127.0.0.1:5000
+```
 
-Hasil Program
-Ringkasan hasil analisis (Summary)
-Top 3 GC Content tertinggi
-Tabel seluruh sekuens
-Grafik GC Content
-File hasil analisis dalam format CSV
+---
 
+# Hasil Program
 
-# 📸 Tampilan Aplikasi
+Aplikasi menghasilkan:
+
+- Ringkasan hasil analisis (Summary)
+- Top 3 GC Content
+- Tabel seluruh sekuens
+- Grafik GC Content
+- File hasil analisis dalam format CSV
+
+---
+
+# Tampilan Aplikasi
 
 ## Halaman Utama
 
 ![Home](screenshots/home_page.png)
 
-
+---
 
 ## Halaman Hasil Analisis
 
 ![Result](screenshots/analysis_result.png)
 
-
+---
 
 ## Visualisasi GC Content
 
