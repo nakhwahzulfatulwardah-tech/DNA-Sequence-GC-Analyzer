@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+
+# Uploaded files
+uploads/*
+!uploads/.gitkeep
+
+# Generated plot
+static/gc_content_plot.png
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store

@@ -1,0 +1,313 @@
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#F9ECEE;
+}
+
+
+
+.banner{
+    width:100%;
+}
+
+.banner img{
+    width:100%;
+    display:block;
+}
+
+.footer-banner{
+    width:100%;
+    margin-top:40px;
+}
+
+.footer-banner img{
+    width:100%;
+    display:block;
+}
+
+.container{
+
+    width:90%;
+    max-width:900px;
+
+    margin:40px auto;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 6px 20px rgba(0,0,0,.15);
+
+}
+
+
+
+.result-container{
+
+    width:95%;
+    max-width:1500px;
+
+    margin:30px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 6px 20px rgba(0,0,0,.15);
+
+}
+
+
+
+h1,h2,h3{
+
+    color:#B54C6D;
+
+}
+
+p{
+
+    color:#555;
+
+    line-height:1.6;
+
+}
+
+
+
+form{
+
+    margin-top:20px;
+
+}
+
+input[type=file]{
+
+    padding:8px;
+
+}
+
+button{
+
+    background:#E88CA8;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 24px;
+
+    border-radius:30px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#D96B91;
+
+}
+
+
+
+.grid-top{
+
+    display:grid;
+
+    grid-template-columns:35% 65%;
+
+    gap:25px;
+
+    margin-top:25px;
+
+}
+
+.grid-bottom{
+
+    display:grid;
+
+    grid-template-columns:30% 70%;
+
+    gap:25px;
+
+    margin-top:25px;
+
+}
+
+
+
+.card{
+
+    background:#FFF8FA;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+
+}
+
+.card h3{
+
+    margin-top:0;
+
+    color:#D85C8B;
+
+}
+
+
+
+.table-wrapper{
+
+    max-height:420px;
+
+    overflow-y:auto;
+
+    border-radius:10px;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+th{
+
+    background:#E88CA8;
+
+    color:white;
+
+    padding:10px;
+
+    position:sticky;
+
+    top:0;
+
+}
+
+td{
+
+    border:1px solid #F3DCE3;
+
+    padding:8px;
+
+    text-align:center;
+
+}
+
+tr:nth-child(even){
+
+    background:#FFF5F8;
+
+}
+
+
+
+.graph{
+
+    text-align:center;
+
+}
+
+.graph img{
+
+    width:100%;
+
+    max-height:400px;
+
+    object-fit:contain;
+
+}
+
+
+.action-buttons{
+
+    text-align:center;
+
+    margin-top:30px;
+
+}
+
+.download-btn,
+.back-btn{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+    margin:10px;
+
+}
+
+.download-btn{
+
+    background:#E88CA8;
+
+    color:white;
+
+}
+
+.download-btn:hover{
+
+    background:#D96B91;
+
+}
+
+.back-btn{
+
+    border:2px solid #E88CA8;
+
+    color:#E88CA8;
+
+    background:white;
+
+}
+
+.back-btn:hover{
+
+    background:#FFF2F7;
+
+}
+
+
+
+@media(max-width:1000px){
+
+.grid-top,
+.grid-bottom{
+
+    grid-template-columns:1fr;
+
+}
+
+.result-container,
+.container{
+
+    width:95%;
+
+}
+
+}

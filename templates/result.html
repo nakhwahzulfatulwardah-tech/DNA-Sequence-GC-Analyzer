@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Analysis Result</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="result-container">
+
+    <h1>DNA Sequence GC Content Analyzer</h1>
+
+    <p><b>Analysis Result</b></p>
+
+    <p><b>File :</b> {{ filename }}</p>
+
+    
+
+    <div class="grid-top">
+
+        <div class="card">
+
+            <h3>Summary</h3>
+
+            <p>Total Sequence :
+                <b>{{ summary.total_sequences }}</b>
+            </p>
+
+            <p>Average GC :
+                <b>{{ summary.average_gc }}%</b>
+            </p>
+
+            <p>Highest GC :
+                <b>{{ summary.highest_gc }}%</b>
+            </p>
+
+            <p>Top Sequence :
+                <b>{{ summary.top_sequence }}</b>
+            </p>
+
+        </div>
+
+        <div class="card graph">
+
+            <h3>GC Content Visualization</h3>
+
+            <img src="{{ url_for('static', filename=plot_file) }}">
+
+        </div>
+
+    </div>
+
+
+    <!-- ===================== -->
+    <!-- Top 3 + Table -->
+    <!-- ===================== -->
+
+    <div class="grid-bottom">
+
+        <div class="card">
+
+            <h3>Top 3 GC Content</h3>
+
+            <ol>
+
+                {% for record in top_three %}
+
+                <li>
+
+                    {{ record.id }}
+
+                    ({{ record.gc_content }}%)
+
+                </li>
+
+                {% endfor %}
+
+            </ol>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>All Sequences</h3>
+
+            <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Length</th>
+
+                    <th>A</th>
+
+                    <th>T</th>
+
+                    <th>G</th>
+
+                    <th>C</th>
+
+                    <th>GC (%)</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody>
+
+                {% for record in records %}
+
+                <tr>
+
+                    <td>{{ record.id }}</td>
+
+                    <td>{{ record.length }}</td>
+
+                    <td>{{ record.count.A }}</td>
+
+                    <td>{{ record.count.T }}</td>
+
+                    <td>{{ record.count.G }}</td>
+
+                    <td>{{ record.count.C }}</td>
+
+                    <td>{{ record.gc_content }}</td>
+
+                </tr>
+
+                {% endfor %}
+
+                </tbody>
+
+            </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    
+
+    <div class="action-buttons">
+
+        <a href="/download"
+           class="download-btn">
+
+            Download CSV
+
+        </a>
+
+        <a href="/"
+           class="back-btn">
+
+            Back Home
+
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
